@@ -1,17 +1,22 @@
 {
-    "languages": [
-          "Python",
-          "JavaScript",
-          "Rust",
-          "PHP",
-          "C",
-          "C++",
-          "Ruby",
-          "Brainfuck",
-          "TempleOS (HolyC)",
-          "Perl",
-          "Go",
-          "Lua",
-          "C#"
-    ]
+        "languages": [
+                    "Python",
+                    "JavaScript",
+                    "Rust",
+                    "PHP",
+                    "C",
+                    "C++",
+                    "Ruby",
+                    "Brainfuck",
+                    "TempleOS (HolyC)",
+                    "Perl",
+                    "Go",
+                    "Lua",
+                    "C#",
+                    "GDScript",
+                    "Java",
+                    "F#",
+                    "TypeScript",
+                    "R"
+        ]
 }
