@@ -11,3 +11,8 @@
 *.go linguist-detectable=true
 *.lua linguist-detectable=true
 *.cs linguist-detectable=true
+*.gd linguist-detectable=true
+*.java linguist-detectable=true
+*.fs linguist-detectable=true
+*.ts linguist-detectable=true
+*.r linguist-detectable=true
