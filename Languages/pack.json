@@ -17,6 +17,22 @@
                     "Java",
                     "F#",
                     "TypeScript",
-                    "R"
+                    "R",
+                    "Bash",
+                    "PowerShell",
+                    "Swift",
+                    "Kotlin",
+                    "Dart",
+                    "Scala",
+                    "Haskell",
+                    "Julia",
+                    "Elixir",
+                    "Erlang",
+                    "Zig",
+                    "Nim",
+                    "D",
+                    "OCaml",
+                    "Groovy",
+                    "Assembly (x86-64 NASM)"
         ]
 }
